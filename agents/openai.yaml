@@ -1,0 +1,14 @@
+interface:
+  display_name: Warikoo Personal Finance
+  short_description: Explore Warikoo’s India-focused money lessons
+  default_prompt: Use $warikoo-personal-finance to explain how Ankur Warikoo approaches
+    budgeting and emergency savings, with video sources.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
